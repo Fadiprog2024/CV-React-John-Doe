@@ -88,19 +88,35 @@ de production locale.
 
 | Critère | Mobile | Ordinateur |
 |---|---:|---:|
-| Performance | 79/100 | 97/100 |
+| Performance | 78/100 | 97/100 |
 | Accessibilité | 100/100 | 100/100 |
 | Bonnes pratiques | 100/100 | 100/100 |
 | SEO | 92/100 | 92/100 |
 
 ### Validation W3C
 
-- HTML compilé de la page d'accueil : 0 erreur
-  et 0 avertissement.
-- CSS personnalisé : aucune erreur.
+Les sept pages HTML du site publié ont été contrôlées :
 
-La validation des autres pages et du DOM généré
-par React reste à compléter.
+- Accueil
+- Services
+- Réalisations
+- Blog
+- Contact
+- Mentions légales
+- GitHub
+
+Résultats :
+
+- HTML : 0 erreur et 0 avertissement sur les sept pages.
+- CSS : 0 erreur et 269 avertissements, notamment liés
+  aux variables CSS et aux extensions propriétaires
+  des navigateurs.
+
+Le validateur confirme la conformité CSS niveau 3 + SVG.
+
+La validation HTML par URL porte sur les documents
+HTML servis et non sur l'intégralité du DOM généré
+dynamiquement par React.
 
 Validateurs utilisés :
 
@@ -112,13 +128,12 @@ le dossier `validation/`.
 
 ## Publication GitHub Pages
 
-Le projet est configuré pour un déploiement avec
-GitHub Actions.
+Le projet est publié sur GitHub Pages grâce à
+un workflow de déploiement automatisé avec GitHub Actions.
 
-Dans Settings > Pages, sélectionner GitHub Actions
-comme source de publication.
+Le site est accessible à l'adresse suivante :
 
-URL du site : à compléter après le déploiement.
+https://fadiprog2024.github.io/CV-React-John-Doe/
 
 ## Limites et crédits
 
@@ -151,7 +166,21 @@ Projet réalisé dans le cadre du devoir
 
 ## Résultats des contrôles qualité
 
+### Audits Lighthouse
+
 - [Lighthouse Desktop](validation/Lighthouse-Desktop.png)
 - [Lighthouse Mobile](validation/Lighthouse-Mobile.png)
-- [Validation W3C HTML - Accueil](validation/W3C-HTML-Accueil.png)
-- [Validation W3C CSS](validation/W3C-CSS.png)
+
+### Validation W3C HTML
+
+- [Accueil](validation/W3C-HTML-Accueil.png)
+- [Services](validation/W3C-HTML-Services.png)
+- [Réalisations](validation/W3C-HTML-Realisations.png)
+- [Blog](validation/W3C-HTML-Blog.png)
+- [Contact](validation/W3C-HTML-Contact.png)
+- [Mentions légales](validation/W3C-HTML-Mentions-Legales.png)
+- [GitHub](validation/W3C-HTML-Github.png)
+
+### Validation W3C CSS
+
+- [Validation CSS](validation/W3C-CSS.png)
