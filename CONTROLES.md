@@ -73,7 +73,7 @@ https://fadiprog2024.github.io/CV-React-John-Doe/
 - [x] Vérifier l'affichage à 375, 768 et 1440 px.
 - [x] Vérifier la console du navigateur.
 - [x] Vérifier les liens des justificatifs dans le README.
-- [ ] Effectuer le commit et le push final.
+- [X] Effectuer le commit et le push final.
 
 ## Limites
 
